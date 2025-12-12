@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/background_light">
+
+    <!-- Header Info -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:background="#E1F5FE">
+        
+        <TextView
+            android:id="@+id/tv_party_name_detail"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Party Name"
+            android:textStyle="bold"
+            android:textSize="20sp"/>
+
+        <TextView
+            android:id="@+id/tv_party_balance_detail"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Balance: ₹ 0.0"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:layout_marginTop="8dp"/>
+    </LinearLayout>
+
+    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#BDBDBD"/>
+
+    <!-- Ledger Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="8dp"
+        android:background="#EEEEEE">
+        <TextView android:layout_width="0dp" android:layout_weight="1" android:text="Date" android:textStyle="bold" android:gravity="center_vertical"/>
+        <TextView android:layout_width="0dp" android:layout_weight="1" android:text="Type" android:textStyle="bold" android:gravity="center_vertical"/>
+        <TextView android:layout_width="0dp" android:layout_weight="1" android:text="Amount" android:textStyle="bold" android:gravity="end|center_vertical"/>
+        <TextView android:layout_width="0dp" android:layout_weight="1" android:text="Balance" android:textStyle="bold" android:gravity="end|center_vertical"/>
+    </LinearLayout>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rv_ledger"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"/>
+
+</LinearLayout>

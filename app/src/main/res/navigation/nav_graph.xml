@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/nav_dashboard">
+
+    <fragment
+        android:id="@+id/nav_dashboard"
+        android:name="com.example.offlinebiz.ui.dashboard.DashboardFragment"
+        android:label="Dashboard" />
+    <fragment
+        android:id="@+id/nav_transactions"
+        android:name="com.example.offlinebiz.ui.transactions.TransactionListFragment"
+        android:label="Transactions" />
+    <fragment
+        android:id="@+id/nav_parties"
+        android:name="com.example.offlinebiz.ui.parties.PartyListFragment"
+        android:label="Parties" />
+    <fragment
+        android:id="@+id/nav_stock"
+        android:name="com.example.offlinebiz.ui.stock.StockFragment"
+        android:label="Stock" />
+    <fragment
+        android:id="@+id/nav_reports"
+        android:name="com.example.offlinebiz.ui.reports.ReportsFragment"
+        android:label="Reports" />
+        
+    <fragment
+        android:id="@+id/nav_add_transaction"
+        android:name="com.example.offlinebiz.ui.transactions.AddTransactionFragment"
+        android:label="Add Transaction" >
+        <argument android:name="TYPE" android:defaultValue="SALE" />
+    </fragment>
+    
+    <fragment
+        android:id="@+id/nav_party_detail"
+        android:name="com.example.offlinebiz.ui.parties.PartyDetailFragment"
+        android:label="Party Ledger" >
+        <argument android:name="partyId" android:defaultValue="0L" type="long"/>
+    </fragment>
+</navigation>
